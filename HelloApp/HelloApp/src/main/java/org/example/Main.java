@@ -1,11 +1,20 @@
 public class Main {
     public static void main(String[] args)
     {
-        String name = "World";
-        if(args.length > 0)
+        String name;
+        StringBuilder names = new StringBuilder();
+        for(String temp : args)
         {
-            name = String.join(", ", args);
+            names.append(temp).append(", ");
         }
-        System.out.println("Hello, " + name + "!");
+        if(args.length == 0)
+        {
+            System.out.println("Hello, World!");
+        }
+        else
+        {
+            names.setLength(names.length() - 2);
+            System.out.println("Hello, " + names + "!");
+        }
     }
 }
