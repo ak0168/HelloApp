@@ -3,16 +3,13 @@ public class Main {
     {
         String name;
         StringBuilder names = new StringBuilder();
-        for(String temp : args)
-        {
-            names.append(temp).append(", ");
+        for(String blah : args) {
+            names.append(blah).append(", ");
         }
-        if(args.length == 0)
-        {
+        if(args.length == 0) {
             System.out.println("Hello, World!");
         }
-        else
-        {
+        else {
             names.setLength(names.length() - 2);
             System.out.println("Hello, " + names + "!");
         }
